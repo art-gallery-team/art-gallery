@@ -1,7 +1,6 @@
 export type Language = 'en' | 'ru' | 'be';
 
 const STORAGE_KEY = 'art-gallery-lang';
-const LANGUAGES: Language[] = ['en', 'ru', 'be'];
 
 const translations = {
   en: {
@@ -493,6 +492,7 @@ const translations = {
 export type TranslationKey = keyof typeof translations.en;
 
 type LanguageListener = (lang: Language) => void;
+
 const listeners = new Set<LanguageListener>();
 
 export function getSavedLanguage(): Language {
@@ -504,14 +504,6 @@ export function setLanguage(lang: Language): void {
   localStorage.setItem(STORAGE_KEY, lang);
   document.documentElement.lang = lang;
   listeners.forEach((listener) => listener(lang));
-}
-
-export function toggleLanguage(): Language {
-  const current = getSavedLanguage();
-  const nextIndex = (LANGUAGES.indexOf(current) + 1) % LANGUAGES.length;
-  const next = LANGUAGES[nextIndex];
-  setLanguage(next);
-  return next;
 }
 
 export function onLanguageChange(listener: LanguageListener): () => void {

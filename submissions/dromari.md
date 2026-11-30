@@ -10,7 +10,7 @@
 - **Live Demo (Production Deploy):** https://art-gallery-alpha-ecru.vercel.app
 - **Repository:** https://github.com/art-gallery-team/art-gallery
 - **Project Board:** https://github.com/orgs/art-gallery-team/projects/1
-- **Candidate Interview Video:** <!-- вставь ссылку на видео защиты/интервью -->
+- **Candidate Interview Video:** https://youtu.be/UwH7CUMPmtY
 
 ## What the Application Does
 
