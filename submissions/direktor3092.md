@@ -24,4 +24,4 @@ Features: public gallery, live auction hall with search/sorting, real-time WebSo
 - **Deploy:** https://art-gallery-alpha-ecru.vercel.app
 - **Repository:** https://github.com/art-gallery-team/art-gallery
 - **Task Board:** https://github.com/orgs/art-gallery-team/projects/1
-- **Interview (me as a candidate):**
+- **Interview (me as a candidate):** https://youtu.be/Pe0fxDREfT8
